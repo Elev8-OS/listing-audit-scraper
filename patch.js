@@ -17,9 +17,9 @@ const SWAPS = [
   ['Die Vorschläge bleiben in der Sprache des Inserats (Deutsch).', 'Die Vorschläge sind in der gewählten Sprache geschrieben.'],
   ['Suggestions stay in the listing’s language (German).', 'Suggestions are written in the language you selected.'],
   // Meta-Ads-Landingpage: Nutzen statt Neugier in der Headline, klarer Einstieg, konkreter Button
-  ['Wie gesund ist dein Inserat?', 'Wie viele Buchungen verschenkt dein Inserat?'], ['How healthy is your listing?', 'How many bookings is your listing giving away?'],
-  ['Wir lesen dein Airbnb-Inserat, legen Bewertungen, Markt und Preise daneben und zeigen dir, was dich Buchungen kostet. Mit fertigen Texten und einem Plan, den du heute starten kannst.', 'Füge deinen Airbnb-Link ein. In einer Minute siehst du, was dein Inserat kostet, mit fertigen Texten und einem Plan, den du heute starten kannst.'],
-  ['We read your Airbnb listing, set reviews, market and prices next to it, and show you what it costs you in bookings. With ready-made copy and a plan you can start today.', 'Paste your Airbnb link. In one minute you see what your listing is costing you, with ready-made copy and a plan you can start today.'],
+  ['Wie gesund ist dein Inserat?', 'Wie viel Umsatz lässt dein Inserat liegen?'], ['How healthy is your listing?', 'How much revenue is your listing leaving on the table?'],
+  ['Wir lesen dein Airbnb-Inserat, legen Bewertungen, Markt und Preise daneben und zeigen dir, was dich Buchungen kostet. Mit fertigen Texten und einem Plan, den du heute starten kannst.', 'Füge deinen Airbnb-Link ein und erhalte in einer Minute den Check, mit konkreten Fixes und fertigen Texten.'],
+  ['We read your Airbnb listing, set reviews, market and prices next to it, and show you what it costs you in bookings. With ready-made copy and a plan you can start today.', 'Paste your Airbnb link and get your check in one minute, with concrete fixes and ready-made copy.'],
   ['Listing Health prüfen', 'Mein Inserat prüfen'], ['Check listing health', 'Check my listing'],
   // [alt, neu]: gilt für Seite und Übersetzungstabelle gleichermaßen (deutscher Text ist der Schlüssel)
   ['value="https://www.airbnb.de/rooms/1175211811818785379"', 'placeholder="https://www.airbnb.de/rooms/…"'],
